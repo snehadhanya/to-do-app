@@ -1,0 +1,57 @@
+body {
+  background: linear-gradient(135deg,#667eea,#764ba2);
+  font-family: Arial;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  background: white;
+  width: 320px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h2 {
+  text-align: center;
+}
+
+.input-box {
+  display: flex;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+}
+
+button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+li {
+  list-style: none;
+  background: #f4f4f4;
+  margin: 6px 0;
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 6px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.filters button {
+  margin: 5px 2px;
+  font-size: 12px;
+}
